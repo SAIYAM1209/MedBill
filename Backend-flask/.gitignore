@@ -1,0 +1,6 @@
+.env
+
+migrations/
+__pycache__/
+
+app/routes/barcode_routes.py

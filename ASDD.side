@@ -1,0 +1,347 @@
+{
+  "id": "ed4e9427-52b7-48a6-86ec-f37a6027bef5",
+  "version": "2.0",
+  "name": "ASDD",
+  "url": "http://localhost:8081",
+  "tests": [{
+    "id": "80538b11-062b-43b4-83ba-3ae40a828771",
+    "name": "first test",
+    "commands": [{
+      "id": "3f6f38c8-efd2-42a2-b1dc-206d4b9438a8",
+      "comment": "",
+      "command": "open",
+      "target": "/tabs/receipts",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f4884a59-f8fa-4d95-94c8-5fd066cea6f7",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1552x832",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b9aa31ce-96f0-4ee1-88d6-938111c15f99",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.r-color-18zdu8c",
+      "targets": [
+        ["css=.r-color-18zdu8c", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div/div/div[2]/div/div[3]/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div/div/div", "xpath:position"]
+      ],
+      "value": "Recent Receipts"
+    }, {
+      "id": "276aa5e1-9183-4dcf-9a3a-d5b31a35b96b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div[2]/div[2]/div[4]/a/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[4]/a/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "72daa2de-3542-4cb5-b71f-df02f672e301",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx:nth-child(3) .css-text-146c3p1",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx:nth-child(3) .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[2]/div/div/div/div[3]/div[2]/h1", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div[3]/div[2]/h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Insights')]", "xpath:innerText"]
+      ],
+      "value": "Insights"
+    }, {
+      "id": "e5cb9444-32df-44d9-af60-678561d37c3a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div[2]/div[2]/div[2]/a/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[2]/a/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9174f36c-0068-4177-9f3e-14c755b0ce30",
+      "comment": "",
+      "command": "verifyValue",
+      "target": "css=.r-height-eu3ka",
+      "targets": [
+        ["css=.r-height-eu3ka", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div/div/div[2]/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9038351c-a056-4808-ad71-acee8b6dc5da",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(5) > .css-view-g5y9jx > .css-text-146c3p1",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(5) > .css-view-g5y9jx > .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div[2]/div[2]/div[5]/a/div[2]", "xpath:idRelative"],
+        ["xpath=//div[5]/a/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4302e508-a9fa-4da0-87e7-01fa385612ca",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.r-fontSize-adyw6z",
+      "targets": [
+        ["css=.r-fontSize-adyw6z", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div[2]/div", "xpath:position"]
+      ],
+      "value": "Aarav Patel"
+    }, {
+      "id": "1b9b88f8-5db9-4d90-a6a2-354f3b23a8dd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1:nth-child(1)",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div[3]/div[2]/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e448f6a7-f531-428d-adf1-684222196a69",
+      "comment": "",
+      "command": "assertEditable",
+      "target": "css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx > .r-appearance-30o5oe",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx > .r-appearance-30o5oe", "css:finder"],
+        ["xpath=//input[@type='checkbox']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div[3]/div[2]/div[3]/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5936e6da-84fb-45ed-8611-b8f8ea9c05ce",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "css=.r-color-1tsma7m",
+      "targets": [
+        ["css=.r-color-1tsma7m", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div[5]/div/div[3]/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[5]/div/div[3]/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b47b21f-e2fe-4345-a0c3-fd546402590f",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.r-pointerEvents-12vffkv:nth-child(1) > .r-flex-13awgt0 > .css-text-146c3p1",
+      "targets": [
+        ["css=.r-pointerEvents-12vffkv:nth-child(1) > .r-flex-13awgt0 > .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div[4]/div[2]/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/div/div[2]/div", "xpath:position"]
+      ],
+      "value": "Dark Mode"
+    }, {
+      "id": "8d165a13-deac-4727-8e86-0a3f4a61e12a",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.css-textHasAncestor-1jxf684",
+      "targets": [
+        ["css=.css-textHasAncestor-1jxf684", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div/div[2]/div[3]/div[2]/span", "xpath:idRelative"],
+        ["xpath=//span", "xpath:position"],
+        ["xpath=//span[contains(.,' • MedBill Pharmacy Main')]", "xpath:innerText"]
+      ],
+      "value": " • MedBill Pharmacy Main"
+    }, {
+      "id": "c7588149-4191-4333-8224-de73acae324a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1:nth-child(1)",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div/div/div/div[2]/div/div[4]/div/div[2]/div/div/div/div[2]/div[2]/div/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d6285b76-8287-46fe-93ee-f63d28518502",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='MedBill Pharmacy Main']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7383f883-4bca-46e6-94ff-472d8946a8ac",
+      "comment": "",
+      "command": "verifyValue",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='MedBill Pharmacy Main']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/input", "xpath:position"]
+      ],
+      "value": "MedBill Pharmacy Main"
+    }, {
+      "id": "496ff9d8-a154-427a-9967-e99ab3907905",
+      "comment": "",
+      "command": "verifyValue",
+      "target": "css=.css-view-g5y9jx:nth-child(3) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(3) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='+91 80000 11111']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div[3]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[3]/input", "xpath:position"]
+      ],
+      "value": "+91 80000 11111"
+    }, {
+      "id": "09c8b9cf-05ca-440c-90ec-94d836d0bf5a",
+      "comment": "",
+      "command": "assertValue",
+      "target": "css=.css-view-g5y9jx:nth-child(4) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='contact@medbill.in']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "contact@medbill.in"
+    }, {
+      "id": "c5a7514f-5eff-4aa7-b38b-e8fde53abcb5",
+      "comment": "",
+      "command": "verifyTitle",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e20550ba-02e4-45fb-9125-4e209641ab4e",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": "205,708.8000183105469"
+    }, {
+      "id": "d0046281-5ef1-4e5b-9051-fef033af21a8",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": "205,708.8000183105469"
+    }, {
+      "id": "174011ec-275a-4d0b-93f2-363f863d5557",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": "205,708.8000183105469"
+    }, {
+      "id": "e75ad653-de31-409f-955a-bcb104a6d512",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "84d5dc15-7e4b-426a-b6d7-5b327d26d957",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(5) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(5) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='123 Health Avenue, Science City Road, Ahmedabad']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div[5]/input", "xpath:idRelative"],
+        ["xpath=//div[5]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f75f1604-f8f7-4707-b8c1-0077d85163de",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='Aarav Patel']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "438de1f6-f553-4a93-b50d-f9e70f92715e",
+      "comment": "",
+      "command": "storeValue",
+      "target": "css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(2) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='Aarav Patel']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/input", "xpath:position"]
+      ],
+      "value": "SAIYAM"
+    }, {
+      "id": "56b65aa6-64b8-4f82-8e24-87ef4f08a0b4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(5) > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(5) > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='123 Health Avenue, Science City Road, Ahmedabad']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div[5]/input", "xpath:idRelative"],
+        ["xpath=//div[5]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "098fdba9-8232-4b7f-90b6-810b1b42f0fc",
+      "comment": "",
+      "command": "assertTitle",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "61d72cb6-d6be-4770-85e7-9a4c088afde1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.r-marginTop-knv0ih > .css-text-146c3p1",
+      "targets": [
+        ["css=.r-marginTop-knv0ih > .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div[2]/div[2]/div/div/div/div/div/div/div[5]/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div/div/div[5]/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "27d2adc3-197d-4265-8d0b-3b8e8bff4723",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["80538b11-062b-43b4-83ba-3ae40a828771"]
+  }],
+  "urls": ["http://localhost:8081/"],
+  "plugins": []
+}
